@@ -70,7 +70,7 @@ security, or the scientific result, each with the evidence. Skip style.
 
 **Keep sessions short.** Model performance [drops as the input grows](https://www.trychroma.com/research/context-rot). Use one session per task, and keep the plan and decisions in files so that a new session can pick them up. If you have corrected the same mistake twice, start again from a clean commit with a better prompt.
 
-**Prefer simple setups.** One agent that writes and one that reviews is often enough. In a physics-code translation, that loop [finished a comparable number of files at about a third of the cost per file](https://doi.org/10.48550/arXiv.2610.09995) of a larger multi-agent workflow.
+**Prefer simple setups.** One agent that writes and one that reviews is often enough. In a physics-code translation, that loop [finished a comparable number of files at about a third of the cost per file](https://doi.org/10.48550/arXiv.2610.09995) of a larger multi-agent workflow. The review is more independent when the reviewer is a different model, rather than the same model in a new session, because one model in two sessions tends to repeat its own mistakes.
 
 **Learn while you work.** Ask "why this and not that?" before you ask for the next feature. For something new to you, write the first version yourself and let the agent review it.
 
