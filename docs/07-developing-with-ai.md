@@ -38,6 +38,8 @@ Goal: <what and why>. Constraints: <data, methods, packages>. Out of scope: <...
 Done when: <a check that can pass or fail>.
 Do not write code yet. Ask me what is unclear, then propose a short plan.
 List every scientific assumption and default value that you intend to use.
+List the [invariants](../GLOSSARY.md#ai-coding-terms) that must never break (safety, privacy, correctness).
+If a rule is missing or two rules conflict, stop and ask rather than guess.
 ```
 
 **Build:**
