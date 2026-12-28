@@ -190,6 +190,10 @@ Plain-language definitions of the technical terms in this guide. Use it to look 
 
 **Vibe coding**: Accepting AI-written code without reading or understanding it. Acceptable for a throwaway experiment, but not for a research result.
 
+**Spec-driven development**: Writing the intent and a short plan (a specification) before the agent writes any code, then checking the result against it. It is the same loop this guide follows in [The loop](docs/07-developing-with-ai.md#the-loop): specify, plan, build, verify. BMAD and GSD are two example frameworks for it. BMAD assigns several named agent roles and produces detailed planning documents; GSD keeps the loop lean. The specific frameworks change often, while the loop they share is the stable part.
+
+**Invariant**: A rule that must hold true no matter what the code does, such as "the same payment is never refunded twice" or "patient data never reaches a log". Name these in the plan so the agent treats them as fixed, not as something to guess.
+
 **Prompt injection**: Hidden or hostile text, for example in a web page or an issue, that tries to make an AI follow someone else's instructions.
 
 **Excessive agency**: Giving an AI more access or freedom than the task needs.
